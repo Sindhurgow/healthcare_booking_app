@@ -1,0 +1,85 @@
+
+[
+  {
+    "id": "1",
+    "name": "Dr. Krishna Murthy ",
+    "specialization": "Cardiologist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": true,
+    "bio": "Expert in cardiovascular care with 10+ years of experience."
+  },
+  {
+    "id": "2",
+    "name": "Dr. Nagesh",
+    "specialization": "Dermatologist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": false,
+    "bio": "Skin specialist passionate about holistic dermatology."
+  },
+
+  {
+    "id": "3",
+    "name": "Dr. Anjali Verma",
+    "specialization": "Cardiologist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": true,
+    "bio": "Expert in cardiovascular care with 10+ years of experience."
+  },
+  {
+    "id": "4",
+    "name": "Dr. Rajesh Mehta",
+    "specialization": "Dermatologist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": false,
+    "bio": "Skin specialist passionate about holistic dermatology."
+  },
+  {
+    "id": "5",
+    "name": "Dr. Priya Sharma",
+    "specialization": "Pediatrician",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": true,
+    "bio": "Dedicated to providing excellent care to children and infants."
+  },
+  {
+    "id": "6",
+    "name": "Dr. Vikram Rao",
+    "specialization": "Neurologist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": true,
+    "bio": "Specialist in brain and nervous system disorders with 15 years of experience."
+  },
+  {
+    "id": "7",
+    "name": "Dr. Neha Bhatia",
+    "specialization": "Orthopedic Surgeon",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": false,
+    "bio": "Focused on sports injuries and joint replacements."
+  },
+  {
+    "id": "8",
+    "name": "Dr. Sameer Desai",
+    "specialization": "General Physician",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": true,
+    "bio": "All-round medical care for all age groups with a preventive approach."
+  },
+  {
+    "id": "9",
+    "name": "Dr. Kavita Joshi",
+    "specialization": "Gynecologist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": true,
+    "bio": "Experienced in women's reproductive health and prenatal care."
+  },
+  {
+    "id": "10",
+    "name": "Dr. Aditya Menon",
+    "specialization": "ENT Specialist",
+    "image": "https://placehold.co/250x180?text=Doctor+Image",
+    "available": false,
+    "bio": "Treating ear, nose, and throat disorders with modern techniques."
+  }
+]
+

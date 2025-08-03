@@ -1,46 +1,81 @@
-# Getting Started with Create React App
+Healthcare Appointment Booking Interface
+A responsive and performance-optimized React + TypeScript web application that allows users to:
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+View a list of doctors
 
-## Available Scripts
+Search and filter doctors by name or specialization
 
-In the project directory, you can run:
+View individual doctor profiles
 
-### `npm start`
+Book appointments through a simple form
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+ Tech Stack
+ Core Tools & Libraries:
+React 19 (with Hooks) – Frontend framework
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+TypeScript – Type-safe development
 
-### `npm test`
+React Router DOM v6 – Page navigation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+CSS3 – Custom, clean, and responsive styling
 
-### `npm run build`
+HTML5 – Semantic markup
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+localStorage Caching (with TTL) – For performance boost
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Custom Loader – While fetching data
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Lazy Loading Images – Faster image rendering
 
-### `npm run eject`
+src/
+├── components/      # UI building blocks
+├── pages/           # Page views (Home, Profile)
+├── utils/           # Utility functions (cache logic)
+├── App.tsx          # Routes config
+├── index.tsx        # Entry point
+├── index.css        # Global styles
+public/
+├── doctors.json     # Static doctor data
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+ Features
+Doctor Listing with Cards
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Search bar with live filtering
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Individual Doctor Profile page
 
-## Learn More
+Booking Form with validation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Appointment success confirmation
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Mobile & tablet responsive
+
+Spinner while loading data
+
+Cached doctor data in localStorage
+
+Smooth hover transitions
+
+| Feature                      | Notes                                            |
+| ---------------------------- | ------------------------------------------------ |
+|  Backend API                 | Replace static `doctors.json` with live API      |
+|  Form persistence            | Save unfinished appointment form in localStorage |
+|  Doctor availability slots   | Add date-based slot picker                       |
+|  PWA Support                 | Installable + offline mode                       |
+|  AI-powered recommendation   | Show suggested doctors based on symptoms         |
+|  Authentication              | Role-based login (admin, user)                   |
+|  Appointment history         | View/manage past appointments                    |
+
+
+ Challenges Faced & Solutions
+
+ React Router Confusion (v6+)
+Problem: New Routes API broke with older nested route styles.
+
+Solution: Used element={<Component />} syntax and ensured paths matched current version.
+
+Data Fetching Experience
+Problem: On slow networks, profile page felt empty before data loaded.
+
+Solution: Added a custom CSS spinner and fallback UI.
